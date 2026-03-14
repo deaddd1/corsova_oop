@@ -1,0 +1,14 @@
+C:\Users\Йохан\Desktop\курсач 3\LootGame\obj\Debug\net8.0\LootGame.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Йохан\Desktop\курсач 3\LootGame\obj\Debug\net8.0\LootGame.AssemblyInfoInputs.cache
+C:\Users\Йохан\Desktop\курсач 3\LootGame\obj\Debug\net8.0\LootGame.AssemblyInfo.cs
+C:\Users\Йохан\Desktop\курсач 3\LootGame\obj\Debug\net8.0\LootGame.csproj.CoreCompileInputs.cache
+C:\Users\Йохан\Desktop\курсач 3\LootGame\bin\Debug\net8.0\LootGame.exe
+C:\Users\Йохан\Desktop\курсач 3\LootGame\bin\Debug\net8.0\LootGame.deps.json
+C:\Users\Йохан\Desktop\курсач 3\LootGame\bin\Debug\net8.0\LootGame.runtimeconfig.json
+C:\Users\Йохан\Desktop\курсач 3\LootGame\bin\Debug\net8.0\LootGame.dll
+C:\Users\Йохан\Desktop\курсач 3\LootGame\bin\Debug\net8.0\LootGame.pdb
+C:\Users\Йохан\Desktop\курсач 3\LootGame\obj\Debug\net8.0\LootGame.dll
+C:\Users\Йохан\Desktop\курсач 3\LootGame\obj\Debug\net8.0\refint\LootGame.dll
+C:\Users\Йохан\Desktop\курсач 3\LootGame\obj\Debug\net8.0\LootGame.pdb
+C:\Users\Йохан\Desktop\курсач 3\LootGame\obj\Debug\net8.0\LootGame.genruntimeconfig.cache
+C:\Users\Йохан\Desktop\курсач 3\LootGame\obj\Debug\net8.0\ref\LootGame.dll
